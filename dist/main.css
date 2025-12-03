@@ -208,7 +208,7 @@ body {
   content: '';
   width: 0.4rem;
   height: 0.3rem;
-  background-color: var(--black);
+  background-color: var(--bg-gray);
   border-radius: 50%;
   opacity: 0;
 }
